@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+section{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+h2{
+    margin-bottom:15px;
+    color:#1e3a8a;
+}
+
+.about,.contact{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.skill-box{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill-box div{
+    background:#2563eb;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+}
+
+footer{
+    text-align:center;
+    background:#1e3a8a;
+    color:white;
+    padding:15px;
+    margin-top:30px;
+}
+
+@media(max-width:600px){
+
+header{
+    padding:25px;
+}
+
+.skill-box{
+    flex-direction:column;
+}
+
+}
